@@ -1,3 +1,9 @@
+:root{
+
+}
+
+
+
 * {
   margin: 0;
   padding: 0;
@@ -15,6 +21,10 @@ svg {
 
 :root {
   --main-font-size: clamp(14px, 2vw, 20px);
+}
+
+p{
+  font-size: 16px;
 }
 
 body {
@@ -48,21 +58,53 @@ h1 {
   --content-spacing: 1rem;
 }
 
-/* picture {
-  display: block;
-  max-height: 460px;
-  height: 100%;
-  width: 100%;
-  object-fit: cover;
-  flex-shrink: 0;
+
+
+.col__text__porfum{
+  color: hsl(228, 12%, 48%);
 }
 
-picture img {
-  display: block;
-  width: 300px;
-  height: 450px;
-  flex-shrink: 0;
-} */
+.col__text p{
+  color: hsl(228, 12%, 48%);
+}
+
+.col__price{
+  display: flex;
+}
+
+.col__price h2{
+  color: hsl(158, 36%, 37%);
+}
+
+.col__price__smol{
+  font-size: 11px;
+  color: hsl(228, 12%, 48%);
+  margin-left: 10px;
+  margin-top: 5px;
+  text-decoration: line-through;
+}
+
+.col__button{
+  background-color: hsl(158, 42%, 18%);
+  color: white;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.col__button:hover{
+  background-color: white;
+  color:hsl(158, 42%, 18%) ;
+  cursor: pointer;
+}
+
+.col__text {
+    display: grid;
+    height: 90%;
+    gap: var(--content-spacing);
+/* padding: var(--content-padding) */
+    padding: 10px;
+  }
+
 
 @media only screen and (min-width: 600px) {
   .col {
@@ -72,7 +114,21 @@ picture img {
 
   .col__text {
     display: grid;
+    height: 90%;
     gap: var(--content-spacing);
-    padding: var(--content-padding);
+/* padding: var(--content-padding) */
+    padding: 10px;
+  }
+
+  .col__text__porfum{
+    font-size: 1rem;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+  }
+
+  .col__text__titel{
+    font-size: 2rem;
+    font-family:  "Fraunces", serif;
+    color: hsl(212, 21%, 14%);
   }
 }
